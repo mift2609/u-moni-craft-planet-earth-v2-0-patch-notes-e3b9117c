@@ -1,0 +1,1 @@
+v2.0: Fixed the bug where Mondays lasted 48 hours; known issue: the weather now has opinions, and it is angry.
